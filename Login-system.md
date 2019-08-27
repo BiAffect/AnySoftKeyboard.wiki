@@ -1,5 +1,5 @@
 When the user first lunch the app, the user needs to agree with the policy in order to move to the next step.
-<a href="url"><img src="https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/consent%20page.png" align="left" height="48" width="48" ></a>
+<a href="url"><img src="https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/consent%20page.png" align="left" height="540" width="1110" ></a>
 After the user agrees with the policy, the system will guide the user to the login page.
 ![](https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/login%20page.png)
 In this wiki, I will illustrate the logic and the code structure of the login system.
