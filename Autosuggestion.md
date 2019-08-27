@@ -1,8 +1,10 @@
-  When the user types a few letters of a word, the keyboard prompts the suggestions which are autosuggestion and allows the user to choose the word they desired. 
-  ![Fig 1.](file:///C:/Users/angie/Desktop/a1.JPG)  
-As long as the user picks the word from autosuggestion, we keep the KeyTypeData and TouchTypeData in the database. 
-![Autosuggestion KeyTypeData](file:///C:/Users/angie/Desktop/a2.JPG)
-![Autosuggestion TouchTypeData (ID5)](file:///C:/Users/angie/Desktop/a3.JPG)
+  When the user types a few letters of a word, the keyboard prompts the suggestions which are autosuggestion and allows the user to choose the word they desired.  
+<a href="url"><img src="https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/auto1.JPG" height="333" width="162" ></a>  
+As long as the user picks the word from autosuggestion, we keep the KeyTypeData(top) and TouchTypeData(bottom) in the database. 
+<a href="url"><img src="https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/auto2.JPG" height="120" width="700" ></a> 
+ 
+<a href="url"><img src="https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/auto3.JPG" height="120" width="700" ></a>  
+
 **_CandidateView_** class is a view which responsible for autosuggestion, and its **__onTouchEvent(@NonNull MotionEvent me). _ _** which be called as a touch screen motion event occurs. Since **_MotionEvent.ACTION_UP_** only occurs when uses choose the word, we put our probes here. The following is the code logic for TouchTypeData saving.  
 ```  
                         final int index = MotionEventCompat.getActionIndex(me); 
