@@ -3,9 +3,8 @@ For privacy protection, we should not collect the exact key the user input. Howe
 Alpha-Numeric: all numbers and the English alphabet.
 
 Space: the "space" key
-
+![](https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/space.png)
 Backspace: the "Backspace" key
-
 ![](https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/backspace.png)
 
 switchToNumber: the "switchToNumber" key, this key enable the user to switch to the number keyboard
