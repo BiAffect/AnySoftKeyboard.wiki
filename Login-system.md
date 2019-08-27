@@ -1,7 +1,7 @@
 When the user first lunch the app, the user needs to agree with the policy in order to move to the next step.
-![](file:///Users/zhenghongma/Desktop/Screenshot_20190827-143235.png)
+![](https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/consent%20page.png)
 After the user agrees with the policy, the system will guide the user to the login page.
-![](file:///Users/zhenghongma/Desktop/Screenshot_20190827-143244.png)
+![](https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/login%20page.png)
 In this wiki, I will illustrate the logic and the code structure of the login system.
 First, I will illustrate the design logic, the logic will be illustrated by two parts: front-end and back-end.
 Front-end:
