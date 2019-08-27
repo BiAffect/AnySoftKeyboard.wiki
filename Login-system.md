@@ -8,6 +8,7 @@ After the user agrees with the policy, the system will guide the user to the log
 
 In this wiki, I will illustrate the logic and the code structure of the login system.
 First, I will illustrate the design logic, the logic will be illustrated by two parts: front-end and back-end.
+
 Front-end:
 
 Back-end:
