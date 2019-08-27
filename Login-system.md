@@ -10,6 +10,25 @@ In this wiki, I will illustrate the logic and the code structure of the login sy
 First, I will illustrate the design logic, the logic will be illustrated by two parts: front-end and back-end.
 
 Front-end:
+Both the email and password textfield on the login page should not be empty. If one of the textfield is empty, when the user press the button ”Next”, the application toss the message "Email should not be empty" or “ Password should not be empty”, rather than jump to keyboard setting page. On the other hand, the input of email should fit the validated email pattern, if the input is not validated, then the application tosses the message “Not a valid email address”.  
+The valid email address should have 4 parts, including local part, @ symbol, domain name, and top-level domain. Take “abc@gmail.com” as an example:
+* Local part: abc
+* @ symbol: @
+* domain name: gmail
+* top-level domain: com
+
+Also, there are some limits for each part of the email:
+Local part only allows the following character:
+* uppercase and lowercase Latin letters A to Z and a to z;
+* digits 0 to 9;
+* printable characters !#$%&'*+-/=?^_`{|}~; 
+* dot ., provided that it is not the first or last character, and shouldn’t be consecutive
+* Isn’t longer than 64 characters
+* Domain (including top-level domain) only can accept:
+* uppercase and lowercase Latin letters A to Z and a to z
+* digits 0 to 9;
+* hyphen -, provided that it is not the first or last character.
+
 
 Back-end:
 After the format validation of the front-end, the system will use the Sage SDK to validate the user account and the password. Once the user clicks "next" button, the backend will send the information to Sage and get a validation message. According to these messages, there will be three ways of error handling.
