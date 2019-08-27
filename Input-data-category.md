@@ -9,9 +9,12 @@ Backspace: the "Backspace" key
 ![](https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/backspace.png)
 
 switchToNumber: the "switchToNumber" key, this key enable the user to switch to the number keyboard
+![](https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/switchToNumber.png)
 
 switchToLetter: the "switchToLetter" key, this key enable the user to switch to the letter keyboard
+![](https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/switchToLetter.png)
 
 Punctuations: 14 punctuations in English grammar: (.?!,:;-[]{}()'")
 
 Symbols: emojis and other symbols
+![](https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/symbols.png)
