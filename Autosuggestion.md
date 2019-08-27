@@ -2,7 +2,7 @@
   ![Fig 1.](file:///C:/Users/angie/Desktop/a1.JPG)  
 As long as the user picks the word from autosuggestion, we keep the KeyTypeData and TouchTypeData in the database. 
 ![Autosuggestion KeyTypeData](file:///C:/Users/angie/Desktop/a2.JPG)
-![Autosuggestion TouchTypeData (ID5 )](file:///C:/Users/angie/Desktop/a3.JPG)
+![Autosuggestion TouchTypeData (ID5)](file:///C:/Users/angie/Desktop/a3.JPG)
 **_CandidateView_** class is a view which responsible for autosuggestion, and its **__onTouchEvent(@NonNull MotionEvent me). _ _** which be called as a touch screen motion event occurs. Since **_MotionEvent.ACTION_UP_** only occurs when uses choose the word, we put our probes here. The following is the code logic for TouchTypeData saving.  
 ```  
                         final int index = MotionEventCompat.getActionIndex(me); 
