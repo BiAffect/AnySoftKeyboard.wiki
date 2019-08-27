@@ -4,6 +4,7 @@ Alpha-Numeric: all numbers and the English alphabet.
 
 Space: the "space" key
 ![](https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/space.png)
+
 Backspace: the "Backspace" key
 ![](https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/backspace.png)
 
