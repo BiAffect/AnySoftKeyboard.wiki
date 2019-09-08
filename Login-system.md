@@ -42,6 +42,6 @@ After the format validation of the front-end, the system will use the Sage SDK t
 
 3. Incorrect/Unregistered email or incorrect password. This situation includes two possibilities: 1 non-existing account, 2 existing account but the wrong password. To protect the privacy of the user, this will be handled as one situation. For example, if a friend of the user knows the personal, work, and University emails of the user, this person can try all 3 and see which one is the right email, and then try and brute force the password. However, if the system doesn't reveal the correct/incorrect username, then that person has to brute force passwords for all 3 emails. 
 
-<a href="url"><img src="https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/Incorrect:Unregistered%20email%20or%20incorrect%20password.png" height="333" width="162" ></a>
+<a href="url"><img src="https://github.com/BiAffect/AnySoftKeyboard/blob/Development/wiki%20image/Incorrect_Unregistered%20email%20or%20incorrect%20password.png" height="333" width="162" ></a>
 
 4. Unknown error, this situation is designed for unknown errors.
