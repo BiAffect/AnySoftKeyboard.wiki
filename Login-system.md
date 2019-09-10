@@ -24,7 +24,7 @@ Local part only allows the following character:
 * printable characters !#$%&'*+-/=?^_`{|}~; 
 * dot ., provided that it is not the first or last character, and shouldn’t be consecutive
 * Isn’t longer than 64 characters
-* Domain (including top-level domain) only can accept:
+Domain (including top-level domain) only can accept:
 * uppercase and lowercase Latin letters A to Z and a to z
 * digits 0 to 9;
 * hyphen -, provided that it is not the first or last character.
